@@ -1,0 +1,22 @@
+# Dataset mentah & output Spark berukuran besar (>100 MB / bisa di-generate ulang)
+US_Accidents_March23.csv
+bersih.parquet/
+
+# Artefak Spark / Hadoop lokal (Windows winutils)
+hadoop/
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Python & Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & temporary Office files
+.DS_Store
+Thumbs.db
+~$*.pptx
+~$*.docx

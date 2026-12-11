@@ -1,0 +1,302 @@
+{
+  "total_raw": 7728394,
+  "total_clean": 7185903,
+  "removed_rows": 542491,
+  "removed_pct": 7.02,
+  "dup_by_event": 541603,
+  "csv_size_mb": 2916.5,
+  "parquet_size_mb": 279.9,
+  "pearson_r_hour": -0.448,
+  "pearson_p_hour": 0.0282,
+  "rush_morning": 1462940,
+  "rush_evening": 1958089,
+  "rush_total": 3421029,
+  "rush_pct": 47.61,
+  "total_grids": 33657,
+  "top1pct_n": 336,
+  "top15_sum": 442256,
+  "top15_pct": 6.15,
+  "top50_sum": 1092584,
+  "top50_pct": 15.2,
+  "top100_sum": 1697141,
+  "top100_pct": 23.62,
+  "top1pct_sum": 3245829,
+  "top1pct_pct": 45.17,
+  "severity": [
+    {
+      "Severity": 1,
+      "count": 64388,
+      "persen": 0.9
+    },
+    {
+      "Severity": 2,
+      "count": 5654710,
+      "persen": 78.69
+    },
+    {
+      "Severity": 3,
+      "count": 1289940,
+      "persen": 17.95
+    },
+    {
+      "Severity": 4,
+      "count": 176865,
+      "persen": 2.46
+    }
+  ],
+  "top10_states": [
+    {
+      "State": "CA",
+      "count": 1629114,
+      "persen": 22.67
+    },
+    {
+      "State": "FL",
+      "count": 780786,
+      "persen": 10.87
+    },
+    {
+      "State": "TX",
+      "count": 563521,
+      "persen": 7.84
+    },
+    {
+      "State": "SC",
+      "count": 371779,
+      "persen": 5.17
+    },
+    {
+      "State": "NY",
+      "count": 314247,
+      "persen": 4.37
+    },
+    {
+      "State": "NC",
+      "count": 310600,
+      "persen": 4.32
+    },
+    {
+      "State": "VA",
+      "count": 274108,
+      "persen": 3.81
+    },
+    {
+      "State": "PA",
+      "count": 262810,
+      "persen": 3.66
+    },
+    {
+      "State": "MN",
+      "count": 178584,
+      "persen": 2.49
+    },
+    {
+      "State": "IL",
+      "count": 164700,
+      "persen": 2.29
+    }
+  ],
+  "top15_hotspots": [
+    {
+      "sel_lat": 34.0,
+      "sel_lon": -118.3,
+      "jumlah_kecelakaan": 48025,
+      "rata_severity": 2.249,
+      "kasus_berat": 11627,
+      "persen_berat": 24.21,
+      "rata_jarak_macet": 0.446,
+      "state_dominan": "CA",
+      "kota_dominan": "Los Angeles",
+      "jam_puncak": 13
+    },
+    {
+      "sel_lat": 35.2,
+      "sel_lon": -80.9,
+      "jumlah_kecelakaan": 34983,
+      "rata_severity": 2.076,
+      "kasus_berat": 3260,
+      "persen_berat": 9.32,
+      "rata_jarak_macet": 0.136,
+      "state_dominan": "NC",
+      "kota_dominan": "Charlotte",
+      "jam_puncak": 8
+    },
+    {
+      "sel_lat": 25.7,
+      "sel_lon": -80.4,
+      "jumlah_kecelakaan": 33381,
+      "rata_severity": 2.029,
+      "kasus_berat": 799,
+      "persen_berat": 2.39,
+      "rata_jarak_macet": 0.344,
+      "state_dominan": "FL",
+      "kota_dominan": "Miami",
+      "jam_puncak": 14
+    },
+    {
+      "sel_lat": 33.9,
+      "sel_lon": -118.3,
+      "jumlah_kecelakaan": 33199,
+      "rata_severity": 2.204,
+      "kasus_berat": 6716,
+      "persen_berat": 20.23,
+      "rata_jarak_macet": 0.356,
+      "state_dominan": "CA",
+      "kota_dominan": "Los Angeles",
+      "jam_puncak": 15
+    },
+    {
+      "sel_lat": 30.4,
+      "sel_lon": -91.2,
+      "jumlah_kecelakaan": 32052,
+      "rata_severity": 2.131,
+      "kasus_berat": 4455,
+      "persen_berat": 13.9,
+      "rata_jarak_macet": 0.238,
+      "state_dominan": "LA",
+      "kota_dominan": "Baton Rouge",
+      "jam_puncak": 15
+    },
+    {
+      "sel_lat": 36.1,
+      "sel_lon": -86.8,
+      "jumlah_kecelakaan": 31603,
+      "rata_severity": 2.202,
+      "kasus_berat": 6573,
+      "persen_berat": 20.8,
+      "rata_jarak_macet": 0.275,
+      "state_dominan": "TN",
+      "kota_dominan": "Nashville",
+      "jam_puncak": 8
+    },
+    {
+      "sel_lat": 25.8,
+      "sel_lon": -80.3,
+      "jumlah_kecelakaan": 31018,
+      "rata_severity": 2.244,
+      "kasus_berat": 7022,
+      "persen_berat": 22.64,
+      "rata_jarak_macet": 0.521,
+      "state_dominan": "FL",
+      "kota_dominan": "Miami",
+      "jam_puncak": 16
+    },
+    {
+      "sel_lat": 34.0,
+      "sel_lon": -118.2,
+      "jumlah_kecelakaan": 27474,
+      "rata_severity": 2.225,
+      "kasus_berat": 6051,
+      "persen_berat": 22.02,
+      "rata_jarak_macet": 0.437,
+      "state_dominan": "CA",
+      "kota_dominan": "Los Angeles",
+      "jam_puncak": 14
+    },
+    {
+      "sel_lat": 30.2,
+      "sel_lon": -97.8,
+      "jumlah_kecelakaan": 25617,
+      "rata_severity": 2.124,
+      "kasus_berat": 3214,
+      "persen_berat": 12.55,
+      "rata_jarak_macet": 0.109,
+      "state_dominan": "TX",
+      "kota_dominan": "Austin",
+      "jam_puncak": 17
+    },
+    {
+      "sel_lat": 29.7,
+      "sel_lon": -95.4,
+      "jumlah_kecelakaan": 25356,
+      "rata_severity": 2.215,
+      "kasus_berat": 5333,
+      "persen_berat": 21.03,
+      "rata_jarak_macet": 0.138,
+      "state_dominan": "TX",
+      "kota_dominan": "Houston",
+      "jam_puncak": 8
+    },
+    {
+      "sel_lat": 40.8,
+      "sel_lon": -74.0,
+      "jumlah_kecelakaan": 24770,
+      "rata_severity": 2.368,
+      "kasus_berat": 8734,
+      "persen_berat": 35.26,
+      "rata_jarak_macet": 0.543,
+      "state_dominan": "NY",
+      "kota_dominan": "Bronx",
+      "jam_puncak": 6
+    },
+    {
+      "sel_lat": 37.5,
+      "sel_lon": -77.5,
+      "jumlah_kecelakaan": 24645,
+      "rata_severity": 2.13,
+      "kasus_berat": 3815,
+      "persen_berat": 15.48,
+      "rata_jarak_macet": 0.257,
+      "state_dominan": "VA",
+      "kota_dominan": "Richmond",
+      "jam_puncak": 8
+    },
+    {
+      "sel_lat": 33.8,
+      "sel_lon": -118.3,
+      "jumlah_kecelakaan": 23894,
+      "rata_severity": 2.279,
+      "kasus_berat": 6500,
+      "persen_berat": 27.2,
+      "rata_jarak_macet": 0.427,
+      "state_dominan": "CA",
+      "kota_dominan": "Gardena",
+      "jam_puncak": 17
+    },
+    {
+      "sel_lat": 28.4,
+      "sel_lon": -81.5,
+      "jumlah_kecelakaan": 23888,
+      "rata_severity": 2.081,
+      "kasus_berat": 1848,
+      "persen_berat": 7.74,
+      "rata_jarak_macet": 0.323,
+      "state_dominan": "FL",
+      "kota_dominan": "Orlando",
+      "jam_puncak": 17
+    },
+    {
+      "sel_lat": 35.8,
+      "sel_lon": -78.7,
+      "jumlah_kecelakaan": 22351,
+      "rata_severity": 2.099,
+      "kasus_berat": 2375,
+      "persen_berat": 10.63,
+      "rata_jarak_macet": 0.142,
+      "state_dominan": "NC",
+      "kota_dominan": "Raleigh",
+      "jam_puncak": 16
+    }
+  ],
+  "road_stats": {
+    "pct_traffic_signal": 15.19,
+    "pct_junction": 7.47,
+    "pct_crossing": 11.29
+  },
+  "weekend_stats": [
+    {
+      "is_weekend": "Akhir Pekan",
+      "jumlah": 1120580,
+      "persen": 15.59,
+      "avg_dist": 0.626,
+      "avg_sev": 2.261
+    },
+    {
+      "is_weekend": "Hari Kerja",
+      "jumlah": 6065323,
+      "persen": 84.41,
+      "avg_dist": 0.524,
+      "avg_sev": 2.212
+    }
+  ]
+}
